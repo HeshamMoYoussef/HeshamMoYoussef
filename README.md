@@ -30,7 +30,7 @@
 
 ### 🧑‍💻 About Me
 
-Senior developer with 5+ years of hands-on experience designing and delivering production-grade applications across mobile, web, and backend platforms. I've shipped 9+ apps to both the App Store and Google Play, spanning healthcare, food tech, e-commerce, and education.
+Senior developer with 5+ years of hands-on experience designing and delivering production-grade applications across Android and iOS platforms. I've shipped 9+ apps to both the App Store and Google Play, spanning healthcare, food tech, e-commerce, and education.
 
 My core focus is clean architecture, scalable systems, and integrating AI-powered workflows to maximize development velocity. I currently work at **Dev Fact Software**, where I architect enterprise solutions, mentor junior developers, and drive best practices across teams.
 
