@@ -1,77 +1,145 @@
-# 👋 Hesham Mohamed Youssef
-
-## **Senior Flutter Developer & Mobile Architect**
-
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=02569B&background=FFFFFF00&center=true&vCenter=true&width=700&lines=Senior+Flutter+Developer+%26+Mobile+Architect;6%2B+Years+Enterprise+Mobile+Development;Clean+Architecture+%26+BLoC+Expert;AI-Powered+Development+Specialist;25%2B+Production+Apps+Delivered;📱+Flutter+Expert+for+iOS%2C+Android+%26+Web)](https://git.io/typing-svg)
+# Hesham Mohamed Youssef
 
-[![](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,2,2,2,2&height=100&section=header&text=Flutter%20Excellence&fontSize=30&fontAlignY=35&animation=twinkling&fontColor=ffffff)](https://github.com/HeshamMoYoussef)
+### Senior Software Developer & Mobile Architect
 
-[![Achievements Typing](https://readme-typing-svg.demolab.com?font=Arial&size=16&duration=4000&pause=2000&color=54C5F8&center=true&vCenter=true&width=600&lines=🚀+Leading+Mobile+Development+at+Dev+Fact+Software;💎+25%2B+Production+Apps+on+App+Store+%26+Play+Store;🤖+AI-Powered+Development+with+Claude+%26+Copilot;📱+Flutter+Expert+for+iOS%2C+Android+%26+Web)](https://git.io/typing-svg)
+`5+ Years Experience` · `9+ Production Apps` · `Enterprise Solutions`
 
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=25D366&logoWidth=20)](https://wa.me/201020082047)
+<br/>
+
+![Status](https://img.shields.io/badge/🟢_Status-Available_for_Hire-00C853?style=for-the-badge)
+![Currently](https://img.shields.io/badge/🔨_Currently-Building_Enterprise_Apps-02569B?style=for-the-badge)
+![Learning](https://img.shields.io/badge/📚_Learning-KMP_&_Compose_Multiplatform-7F52FF?style=for-the-badge)
+
+<br/>
+
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201020082047)
 [![Phone](https://img.shields.io/badge/📞_+20_102_008_2047-02569B?style=for-the-badge)](tel:+201020082047)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=D14836&logoWidth=20)](mailto:hesham@dev-factsoftware.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0077B5&logoWidth=20)](https://linkedin.com/in/devheshamaladss)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white&labelColor=000000&logoWidth=20)](https://dev-factsoftware.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hesham@dev-factsoftware.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/devheshamaladss)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://dev-factsoftware.com)
 
-[![Profile Views](https://komarev.com/ghpvc/?username=HeshamMoYoussef&label=Profile%20Views&color=brightgreen&style=for-the-badge&labelColor=brightgreen)](https://github.com/HeshamMoYoussef)
-[![GitHub followers](https://img.shields.io/github/followers/HeshamMoYoussef?label=Followers&style=for-the-badge&color=blue&labelColor=blue&logoColor=white&logo=github)](https://github.com/HeshamMoYoussef)
-[![GitHub Stars](https://img.shields.io/github/stars/HeshamMoYoussef?label=Stars&style=for-the-badge&color=yellow&labelColor=yellow&logoColor=white&logo=github)](https://github.com/HeshamMoYoussef)
+<br/>
 
-[![](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)](https://github.com/HeshamMoYoussef)
+<img src="https://komarev.com/ghpvc/?username=HeshamMoYoussef&label=Profile+Views&color=02569B&style=for-the-badge" alt="Profile Views"/>
 
 </div>
 
 ---
 
-## 🎯 **Executive Summary**
+### 🧑‍💻 About Me
 
-[![Executive Summary](https://readme-typing-svg.demolab.com?font=Arial&size=18&duration=3000&pause=1000&color=FF6B6B&center=false&vCenter=true&width=1000&lines=Seasoned+Senior+Flutter+Developer+with+6%2B+Years+of+Mobile+Excellence;Architecting+Enterprise-Grade+Cross-Platform+Applications;Proven+Track+Record+in+Healthcare%2C+Restaurant+%26+E-commerce+Domains;AI-Powered+Development+Pioneer+using+Claude+Code+%26+GitHub+Copilot)](https://git.io/typing-svg)
+Senior developer with 5+ years of hands-on experience designing and delivering production-grade applications across mobile, web, and backend platforms. I've shipped 9+ apps to both the App Store and Google Play, spanning healthcare, food tech, e-commerce, and education.
 
-### 📊 **Professional Metrics Dashboard**
-
-[![](https://github-readme-activity-graph.vercel.app/graph?username=HeshamMoYoussef&bg_color=000000&color=02569B&line=54C5F8&point=FFC108&area=true&hide_border=true)](https://github.com/HeshamMoYoussef)
-
-```
-📈 Experience:    ████████████████████████████████████████  6+ Years (100%)
-📱 Flutter:       ████████████████████████████████████████  6+ Years (100%)
-🏆 Projects:      ████████████████████████████████████████  25+ Delivered (100%)
-📊 Success:       ██████████████████████████████████████░░  98%+ Rate (98%)
-🤖 AI Tools:      ████████████████████████████░░░░░░░░░░░░  Expert (75%)
-🏥 Healthcare:    ████████████████████████████████░░░░░░░░  Specialist (85%)
-```
-
-| **🎯 Metric** | **📊 Value** | **🚀 Impact** | **📈 Growth** |
-|:---|:---|:---|:---|
-| ![Experience](https://img.shields.io/badge/Experience-6%2B%20Years-brightgreen?style=flat-square) | ![Flutter](https://img.shields.io/badge/Flutter-6%2B%20Years-02569B?style=flat-square) | ![Projects](https://img.shields.io/badge/Projects-25%2B%20Delivered-orange?style=flat-square) | ![Success](https://img.shields.io/badge/Success-98%25%2B-success?style=flat-square) |
-| ![Domains](https://img.shields.io/badge/Domains-4%2B%20Industries-red?style=flat-square) | ![Team](https://img.shields.io/badge/Team-Leadership-purple?style=flat-square) | ![Apps](https://img.shields.io/badge/Apps-25%2B%20Published-yellow?style=flat-square) | ![AI](https://img.shields.io/badge/AI%20Dev-Expert-9C27B0?style=flat-square) |
+My core focus is clean architecture, scalable systems, and integrating AI-powered workflows to maximize development velocity. I currently work at **Dev Fact Software**, where I architect enterprise solutions, mentor junior developers, and drive best practices across teams.
 
 ---
 
-## 🚀 **Core Competencies**
+### ⚡ Current Activity
+
+```
+🟢  Available for new projects & collaborations
+🔨  Building multi-app enterprise systems
+🤖  Integrating AI tools (Claude Code, Copilot, MCP) into daily workflows
+📱  Exploring Kotlin Multiplatform & Compose Multiplatform
+👥  Mentoring junior Flutter developers
+📖  Contributing to open-source Flutter architecture samples
+```
+
+---
+
+### 🛠 Tech Stack
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td><b>Mobile & Frontend</b></td>
+<td>
 
-### 👥 **Leadership & Architecture**
-* ✅ **Clean Architecture**: Expert in scalable app design
-* ✅ **State Management**: BLoC, GetX, Provider, Riverpod
-* ✅ **Team Mentorship**: Junior developer guidance
-* ✅ **Code Reviews**: Quality assurance & best practices
-* ✅ **Project Planning**: Agile methodology implementation
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![iOS](https://img.shields.io/badge/iOS-000000?style=flat-square&logo=ios&logoColor=white)
+![Web](https://img.shields.io/badge/Web_(PWA)-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td><b>Architecture</b></td>
+<td>
 
-### 🔧 **Technical Excellence**
-* ✅ **Cross-Platform**: iOS, Android, Web from single codebase
-* ✅ **AI Integration**: Claude Code, Copilot, Gemini, MCP
-* ✅ **Payment Systems**: Stripe, PayPal, Custom gateways
-* ✅ **Real-time**: Firebase, WebSocket, GPS tracking
-* ✅ **Performance**: App optimization & native performance
+![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-6C757D?style=flat-square)
+![BLoC](https://img.shields.io/badge/BLoC-02569B?style=flat-square)
+![GetX](https://img.shields.io/badge/GetX-8B5CF6?style=flat-square)
+![Provider](https://img.shields.io/badge/Provider-00C853?style=flat-square)
+![Riverpod](https://img.shields.io/badge/Riverpod-1565C0?style=flat-square)
+![MVI](https://img.shields.io/badge/MVI-FF5722?style=flat-square)
+![MVVM](https://img.shields.io/badge/MVVM-795548?style=flat-square)
+![SOLID](https://img.shields.io/badge/SOLID-FF6F00?style=flat-square)
+![TDD](https://img.shields.io/badge/TDD-4CAF50?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td><b>Backend & Data</b></td>
+<td>
+
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![REST API](https://img.shields.io/badge/REST_API-009688?style=flat-square)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=flat-square)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Hive](https://img.shields.io/badge/Hive-FFC107?style=flat-square)
+![Drift](https://img.shields.io/badge/Drift_DB-02569B?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td><b>DevOps & CI/CD</b></td>
+<td>
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+![Fastlane](https://img.shields.io/badge/Fastlane-00F200?style=flat-square&logo=fastlane&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+</td>
+</tr>
+<tr>
+<td><b>Integrations</b></td>
+<td>
+
+![Google Maps](https://img.shields.io/badge/Google_Maps-4285F4?style=flat-square&logo=google-maps&logoColor=white)
+![GPS Tracking](https://img.shields.io/badge/GPS_Tracking-FF5722?style=flat-square)
+![Stripe](https://img.shields.io/badge/Stripe-008CDD?style=flat-square&logo=stripe&logoColor=white)
+![PayPal](https://img.shields.io/badge/PayPal-00457C?style=flat-square&logo=paypal&logoColor=white)
+![FCM](https://img.shields.io/badge/Push_Notifications-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![IAP](https://img.shields.io/badge/In--App_Purchase-34A853?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td><b>AI-Powered Dev</b></td>
+<td>
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/Copilot-000000?style=flat-square&logo=github-copilot&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=google-gemini&logoColor=white)
+![MCP Servers](https://img.shields.io/badge/MCP_Servers-02569B?style=flat-square)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td><b>Publishing</b></td>
+<td>
+
+![Play Store](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=google-play&logoColor=white)
+![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=app-store&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
 </td>
 </tr>
@@ -79,158 +147,62 @@
 
 ---
 
-## 🛠️ **Advanced Technology Stack**
-
-[![Tech Stack](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2000&pause=500&color=36BCF7&center=true&vCenter=true&width=500&lines=Flutter+Technology+Arsenal;6%2B+Years+Mobile+Excellence;Enterprise+Grade+Solutions)](https://git.io/typing-svg)
-
-### **📱 Mobile Development Excellence**
-
-[![](https://skillicons.dev/icons?i=flutter,dart,androidstudio,firebase,figma,vscode&perline=6&theme=dark)](https://skillicons.dev)
-
-![Flutter](https://img.shields.io/badge/Flutter-6%2B%20Years-02569B?style=for-the-badge&logo=flutter&logoColor=white&labelColor=02569B)
-![Dart](https://img.shields.io/badge/Dart-Expert-0175C2?style=for-the-badge&logo=dart&logoColor=white&labelColor=0175C2)
-![Android](https://img.shields.io/badge/Android-Production-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=3DDC84)
-![iOS](https://img.shields.io/badge/iOS-Production-000000?style=for-the-badge&logo=ios&logoColor=white&labelColor=000000)
-![Web](https://img.shields.io/badge/Flutter%20Web-PWA-02569B?style=for-the-badge&logo=flutter&logoColor=white&labelColor=02569B)
-
-### **🏗️ Architecture & State Management**
-
-[![](https://skillicons.dev/icons?i=dart,git,github,vscode&perline=4&theme=dark)](https://skillicons.dev)
-
-![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-Expert-02569B?style=for-the-badge)
-![BLoC](https://img.shields.io/badge/BLoC-Primary-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![GetX](https://img.shields.io/badge/GetX-Advanced-8B5CF6?style=for-the-badge)
-![Provider](https://img.shields.io/badge/Provider-Expert-00C853?style=for-the-badge)
-![Riverpod](https://img.shields.io/badge/Riverpod-Advanced-1565C0?style=for-the-badge)
-![SOLID](https://img.shields.io/badge/SOLID-Principles-FF6F00?style=for-the-badge)
-
-### **🤖 AI-Powered Development**
-
-[![](https://skillicons.dev/icons?i=github,vscode&perline=2&theme=dark)](https://skillicons.dev)
-
-![Claude Code](https://img.shields.io/badge/Claude_Code-Expert-D97757?style=for-the-badge&logo=anthropic&logoColor=white&labelColor=D97757)
-![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-Daily_Use-000000?style=for-the-badge&logo=github-copilot&logoColor=white&labelColor=000000)
-![Gemini](https://img.shields.io/badge/Gemini_AI-Integration-8E75B2?style=for-the-badge&logo=google-gemini&logoColor=white&labelColor=8E75B2)
-![Cursor](https://img.shields.io/badge/Cursor_AI-Development-000000?style=for-the-badge)
-![MCP](https://img.shields.io/badge/MCP_Servers-Custom_Tools-02569B?style=for-the-badge)
-
-### **☁️ Backend & Database**
-
-[![](https://skillicons.dev/icons?i=firebase,mysql,sqlite,postgresql,redis,graphql&perline=6&theme=dark)](https://skillicons.dev)
-
-![Firebase](https://img.shields.io/badge/Firebase-Full_Suite-FFCA28?style=for-the-badge&logo=firebase&logoColor=black&labelColor=FFCA28)
-![REST API](https://img.shields.io/badge/REST_API-Expert-009688?style=for-the-badge)
-![GraphQL](https://img.shields.io/badge/GraphQL-Advanced-E10098?style=for-the-badge&logo=graphql&logoColor=white&labelColor=E10098)
-![WebSocket](https://img.shields.io/badge/WebSocket-Real--time-010101?style=for-the-badge)
-![SQLite](https://img.shields.io/badge/SQLite-Local_DB-003B57?style=for-the-badge&logo=sqlite&logoColor=white&labelColor=003B57)
-![Hive](https://img.shields.io/badge/Hive-NoSQL-FFC107?style=for-the-badge)
-
-### **⌨️ CLI & DevOps Tools**
-
-[![](https://skillicons.dev/icons?i=git,github,docker,linux,bash&perline=5&theme=dark)](https://skillicons.dev)
-
-![Flutter CLI](https://img.shields.io/badge/Flutter_CLI-Expert-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart CLI](https://img.shields.io/badge/Dart_CLI-Expert-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Firebase CLI](https://img.shields.io/badge/Firebase_CLI-Expert-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/Git-Expert-F05032?style=for-the-badge&logo=git&logoColor=white)
-![ADB](https://img.shields.io/badge/ADB-Debug-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Fastlane](https://img.shields.io/badge/Fastlane-CI%2FCD-00F200?style=for-the-badge&logo=fastlane&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-Automation-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-
-### **🗺️ Maps & 💳 Payments**
-
-![Google Maps](https://img.shields.io/badge/Google_Maps-Integration-4285F4?style=for-the-badge&logo=google-maps&logoColor=white&labelColor=4285F4)
-![GPS Tracking](https://img.shields.io/badge/GPS_Tracking-Real--time-FF5722?style=for-the-badge)
-![Stripe](https://img.shields.io/badge/Stripe-Payments-008CDD?style=for-the-badge&logo=stripe&logoColor=white&labelColor=008CDD)
-![PayPal](https://img.shields.io/badge/PayPal-Integration-00457C?style=for-the-badge&logo=paypal&logoColor=white&labelColor=00457C)
-![In App Purchase](https://img.shields.io/badge/In_App_Purchase-iOS%2FAndroid-34A853?style=for-the-badge)
-
-### **📲 Publishing & Tools**
-
-[![](https://skillicons.dev/icons?i=androidstudio,vscode,figma,postman&perline=4&theme=dark)](https://skillicons.dev)
-
-![Play Store](https://img.shields.io/badge/Google_Play-Published-414141?style=for-the-badge&logo=google-play&logoColor=white&labelColor=414141)
-![App Store](https://img.shields.io/badge/App_Store-Published-0D96F6?style=for-the-badge&logo=app-store&logoColor=white&labelColor=0D96F6)
-![VS Code](https://img.shields.io/badge/VS_Code-Primary-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-IDE-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-API_Testing-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-Design-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-
----
-
-## 🏆 **Specialized Expertise**
-
-### **🤖 AI-Powered Development** - *10x Productivity*
-
-| **Tool** | **Usage** | **Features** | **Experience** |
-|:---|:---|:---|:---|
-| **Claude Code** | Agentic Coding | Architecture design, Code generation, MCP | Daily Use |
-| **GitHub Copilot** | Code Completion | Inline suggestions, Test generation | 2+ Years |
-| **Gemini** | Multi-modal | Code analysis, Problem solving | 1+ Year |
-| **MCP Servers** | Custom Tools | File operations, API connections | Expert |
-
-### **⚡ Real-time Systems** - *High-Performance Applications*
-
-* 🔥 **GPS Tracking**: Real-time location tracking for healthcare & delivery apps
-* 💬 **WebSocket**: Live updates, chat applications, real-time notifications
-* 🔔 **Push Notifications**: FCM integration with advanced targeting
-* 📊 **Live Data**: Real-time analytics & dashboard updates
-
-### **🏢 Domain Expertise** - *Enterprise Solutions*
-
-* 🏥 **Healthcare**: Homecare apps, Medical education platforms, Patient management
-* 🍽️ **Restaurant**: Multi-app ecosystems (Kitchen, User, Delivery, Table, Waiter)
-* 🛒 **E-commerce**: Multi-vendor platforms, Payment integration
-* 🎓 **Education**: E-learning platforms, Video streaming, Quiz systems
-
----
-
-## 🚀 **Enterprise Project Portfolio**
-
-### **🎯 Comprehensive Project Showcase**
-
-*Leading enterprise-level solutions across multiple industries*
-
----
-
-### 🏥 **Healthcare & Medical Solutions**
-
-[![Healthcare Tech Stack](https://skillicons.dev/icons?i=flutter,dart,firebase,git&perline=4&theme=dark)](https://skillicons.dev)
+### 🚀 Featured Projects
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%">
 
-#### **🏥 Emdad Homecare** - *Complete Healthcare Platform*
+#### 🏥 Emdad Homecare
 
-**🔧 Technology Stack**:
-[![Flutter BLoC Firebase Maps](https://skillicons.dev/icons?i=flutter,dart,firebase&perline=3&theme=dark)](https://skillicons.dev)
+Healthcare platform connecting patients with doctors & drivers for home medical visits. Serving thousands of patients across multiple cities.
 
-**🎯 Key Features:**
-* ✅ **Real-time GPS tracking** for doctors and drivers
-* ✅ **Complete payment integration** with multiple gateways
-* ✅ **Push notifications** for appointments & updates
-* ✅ **Multi-language support** (Arabic/English)
-* ✅ **Patient medical history** management
+`Real-time GPS` `Payment Gateways` `Multi-language` `Push Notifications` `Medical History`
 
-**📊 Impact**: Serving thousands of patients with home medical visits
+**Stack:** Flutter · BLoC · Firebase · Google Maps
 
 </td>
-<td width="50%" valign="top">
+<td width="50%">
 
-#### **👑 MedKing** - *Medical Education Platform*
+#### 👑 MedKing
 
-**🔧 Technology Stack**:
-[![Flutter BLoC Firebase Video](https://skillicons.dev/icons?i=flutter,dart,firebase&perline=3&theme=dark)](https://skillicons.dev)
+Medical education platform with premium video courses, assessments & certifications for medical students.
 
-**🎯 Key Features:**
-* ✅ **Premium video courses** for medical students
-* ✅ **Subscription management** with payment gateways
-* ✅ **Offline video downloads** for learning on-the-go
-* ✅ **Quiz & assessment system** with certificates
-* ✅ **Progress tracking** & bookmarking
+`Video Streaming` `Subscriptions` `Offline Downloads` `Progress Tracking` `Certificates`
 
-**📊 Impact**: Empowering medical students with quality education
+**Stack:** Flutter · BLoC · Firebase
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+#### 🍽 Foodein — 5 App Ecosystem
+
+Complete restaurant management system with real-time synchronization across all modules.
+
+| App | Purpose |
+|:---|:---|
+| 📱 Customer App | Menu, cart, payments, order tracking |
+| 🧑‍🍳 Kitchen App | Real-time order management & status |
+| 🚗 Delivery App | GPS routing & live driver tracking |
+| 🍽 Table App | QR code scanning & split billing |
+| 👨‍🍳 Waiter App | Order taking & payment processing |
+
+**Stack:** Flutter · Provider · WebSocket · Google Maps
+
+</td>
+<td width="50%">
+
+#### 💊 MEDICARE — 2 App Platform
+
+Multi-vendor marketplace supporting multiple delivery categories with real-time tracking.
+
+`Pharmacy` `Grocery` `Food` `Parcel Delivery`
+
+`Multi-vendor` `Live Tracking` `Social Login` `Video Content` `Multiple Payments`
+
+**Stack:** Flutter · GetX · Firebase · Google Maps
 
 </td>
 </tr>
@@ -238,295 +210,109 @@
 
 ---
 
-### 🍽️ **Restaurant & Food Industry**
-
-[![Restaurant Tech Stack](https://skillicons.dev/icons?i=flutter,dart,firebase,mysql&perline=4&theme=dark)](https://skillicons.dev)
-
-#### **🍽️ Foodein Restaurant System** - *5-App Ecosystem*
-
-**🔧 Technology Stack**:
-[![Flutter Provider Firebase Maps WebSocket](https://skillicons.dev/icons?i=flutter,dart,firebase&perline=3&theme=dark)](https://skillicons.dev)
-
-**📱 Applications Suite:**
-
-| **App** | **Purpose** | **Technology** | **Features** |
-|:---|:---|:---|:---|
-| 🧑‍🍳 **Kitchen App** | Order Management | Flutter, Provider | Real-time orders, Status updates |
-| 📱 **User App** | Customer Ordering | Flutter, Firebase | Menu, Cart, Payments, Tracking |
-| 🚗 **Delivery App** | Driver Management | Google Maps, GPS | Route optimization, Live tracking |
-| 🍽️ **Table App** | Dine-in Orders | QR Code, Drift DB | Table scanning, Split billing |
-| 👨‍🍳 **Waiter App** | Service Management | Real-time Sync | Order taking, Payment processing |
-
-**🎯 Key Achievements:**
-* ✅ **Real-time order synchronization** across all 5 apps
-* ✅ **Live GPS tracking** for delivery drivers
-* ✅ **QR code table ordering** system
-* ✅ **Multiple payment methods** integration
-* ✅ **Audio notifications** for new orders
-
-**📊 Business Impact**: Complete restaurant operations digitization
-
----
-
-### 🛒 **E-commerce Solutions**
-
-[![E-commerce Tech Stack](https://skillicons.dev/icons?i=flutter,dart,firebase&perline=3&theme=dark)](https://skillicons.dev)
-
-#### **💊 MEDICARE** - *Multi-Vendor E-commerce Platform (2 Apps)*
-
-**🔧 Technology Stack**:
-[![Flutter GetX Firebase Maps](https://skillicons.dev/icons?i=flutter,dart,firebase&perline=3&theme=dark)](https://skillicons.dev)
-
-**🎯 Platform Features:**
-* ✅ **Multi-vendor marketplace** (Pharmacy, Grocery, Food, Parcel)
-* ✅ **Real-time delivery tracking** with GPS
-* ✅ **Multiple payment gateways** support
-* ✅ **Social login** (Google, Facebook, Apple)
-* ✅ **Video content** integration
-
-**📊 Market Impact**: Comprehensive multi-vendor delivery platform
-
----
-
-### 📂 **Open Source Projects**
+### 🎯 What I Bring to the Table
 
 <table>
 <tr>
-<td align="center" width="25%">
+<td width="50%">
+
+#### 👥 Leadership & Process
+- Clean Architecture design for scalable apps
+- Team mentorship & code review culture
+- Agile methodology & sprint planning
+- Cross-functional collaboration with designers & backend teams
+
+</td>
+<td width="50%">
+
+#### 🔧 Technical Depth
+- Cross-platform apps from a single codebase (iOS, Android, Web)
+- AI-assisted development for faster delivery
+- Complex payment & real-time tracking integrations
+- Performance optimization & native-level UX
+
+</td>
+</tr>
+</table>
+
+---
+
+### 📂 Open Source
+
+<table>
+<tr>
+<td align="center" width="16%">
 <a href="https://github.com/HeshamMoYoussef/books_clean_architecture">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Books.png" width="60"/><br/>
-<b>📚 Books App</b><br/>
+<b>📚 Books App</b></a><br/>
 <sub>Clean Architecture</sub>
-</a>
 </td>
-<td align="center" width="25%">
+<td align="center" width="16%">
 <a href="https://github.com/HeshamMoYoussef/clean_architecture_posts">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Memo.png" width="60"/><br/>
-<b>📝 Posts App</b><br/>
+<b>📝 Posts App</b></a><br/>
 <sub>REST API + Either</sub>
-</a>
 </td>
-<td align="center" width="25%">
+<td align="center" width="16%">
 <a href="https://github.com/HeshamMoYoussef/movies_clean_architecture">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Clapper%20Board.png" width="60"/><br/>
-<b>🎬 Movies App</b><br/>
+<b>🎬 Movies App</b></a><br/>
 <sub>TMDB Integration</sub>
-</a>
 </td>
-<td align="center" width="25%">
+<td align="center" width="16%">
 <a href="https://github.com/HeshamMoYoussef/instagram_app">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Camera%20with%20Flash.png" width="60"/><br/>
-<b>📸 Instagram Clone</b><br/>
+<b>📸 Instagram Clone</b></a><br/>
 <sub>Firebase + Firestore</sub>
-</a>
 </td>
-</tr>
-<tr>
-<td align="center" width="25%">
+<td align="center" width="16%">
 <a href="https://github.com/HeshamMoYoussef/Flower_Store">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Blossom.png" width="60"/><br/>
-<b>🌸 Flower Store</b><br/>
-<sub>E-commerce App</sub>
-</a>
+<b>🌸 Flower Store</b></a><br/>
+<sub>E-commerce</sub>
 </td>
-<td align="center" width="25%">
+<td align="center" width="16%">
 <a href="https://github.com/HeshamMoYoussef/edumaster_pro">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Graduation%20Cap.png" width="60"/><br/>
-<b>🎓 EduMaster Pro</b><br/>
-<sub>Educational Platform</sub>
-</a>
-</td>
-<td align="center" width="25%">
-<a href="https://github.com/HeshamMoYoussef/news_corner">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Newspaper.png" width="60"/><br/>
-<b>📰 News Corner</b><br/>
-<sub>News Aggregator</sub>
-</a>
-</td>
-<td align="center" width="25%">
-<a href="https://github.com/HeshamMoYoussef/match">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Video%20Game.png" width="60"/><br/>
-<b>🎮 Match Game</b><br/>
-<sub>Flutter Game</sub>
-</a>
+<b>🎓 EduMaster Pro</b></a><br/>
+<sub>Education Platform</sub>
 </td>
 </tr>
 </table>
 
----
-
-### **📊 Portfolio Summary**
-
-| **🏗️ Category** | **🔧 Technologies** | **📈 Impact** | **📱 Apps** |
-|:---|:---|:---|:---|
-| **🏥 Healthcare** | Flutter, BLoC, Firebase, Maps, Payments | Thousands of patients served | 2 Apps |
-| **🍽️ Restaurant** | Flutter, Provider, WebSocket, GPS, QR | Complete operations digitization | 5 Apps |
-| **🛒 E-commerce** | Flutter, GetX, Firebase, Multi-vendor | Multi-category marketplace | 2 Apps |
-| **🎓 Education** | Flutter, BLoC, Video Streaming | Quality medical education | 2 Apps |
-| **🏗️ Architecture** | Clean Architecture, BLoC, TDD | Open source community | 8 Apps |
+> 💡 Most of my work is in **private enterprise repositories** — these open-source projects showcase my architecture approach and coding style.
 
 ---
 
-## 📈 **Contribution Highlights**
+### 📈 Career Journey
+
+| Year | Role | Highlights |
+|:---:|:---|:---|
+| **2018** | Junior Developer | Flutter & Dart fundamentals, first production apps |
+| **2019** | Mid Developer | Published apps, REST API mastery, state management |
+| **2020** | Mid-Senior | Clean Architecture adoption, design patterns, testing |
+| **2021** | Senior Developer | BLoC expertise, Firebase advanced, performance tuning |
+| **2022** | Senior Developer | Enterprise projects, payment systems, GPS tracking |
+| **2023** | Senior Developer | Healthcare & restaurant multi-app ecosystems |
+| **2024+** | Senior + AI Pioneer | AI-powered dev, Claude Code, team mentorship |
+
+---
 
 <div align="center">
 
-> **Even though my projects are mostly private, I'm constantly active:**
+### 🤝 Let's Work Together
 
-</div>
+I'm available for **freelance projects**, **full-time senior roles**, **architecture consulting**, and **mentoring**.
 
-| **💻 Daily Coding** | **🏗️ Architecture** | **👥 Team Impact** | **📚 Learning** |
-|:---:|:---:|:---:|:---:|
-| **500+ commits/year** | **25+ Apps** | **Code Reviews** | **Continuous Growth** |
-| Private repositories | Delivered | Mentoring Juniors | New Technologies |
-| Enterprise solutions | Clean Architecture | Knowledge Sharing | AI Tools Mastery |
-| Building daily | Best Practices | Tech Leadership | Industry Trends |
+<br/>
 
-### **🔥 Development Activity**
-
-```text
-Flutter/Dart    ████████████████████████░░   95%   ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱  Expert
-Clean Arch      ████████████████████████░░   95%   ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱  Expert
-Firebase        ████████████████████░░░░░░   80%   ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱▱▱  Advanced
-AI Tools        ██████████████████░░░░░░░░   75%   ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱▱▱▱  Advanced
-Testing/CI      ████████████████░░░░░░░░░░   70%   ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱▱▱▱▱  Proficient
-```
-
----
-
-## 📈 **Professional Development Timeline**
-
-[![Timeline](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=FF6B6B&center=true&vCenter=true&width=600&lines=6%2B+Years+Professional+Journey;From+Junior+to+Senior+Developer;Clean+Architecture+Mastery;AI-Powered+Development+Pioneer)](https://git.io/typing-svg)
-
-### **🚀 Career Evolution Journey**
-
-```
-timeline
-    title Senior Flutter Developer Journey
-    
-    2018 : Foundation Phase
-         : Flutter & Dart Fundamentals
-         : Mobile Development Basics
-         : First Applications
-    
-    2019 : Professional Development
-         : Production Apps Deployment
-         : API Integration Mastery
-         : State Management Learning
-    
-    2020 : Architecture Phase
-         : Clean Architecture Expert
-         : Design Patterns Mastery
-         : Testing Implementation
-    
-    2021 : State Management
-         : BLoC Pattern Expert
-         : Firebase Advanced
-         : Performance Optimization
-    
-    2022 : Senior Developer
-         : Enterprise Projects
-         : Payment Integration
-         : Maps & GPS Tracking
-    
-    2023 : Domain Expert
-         : Healthcare Applications
-         : Restaurant Systems
-         : Multi-app Ecosystems
-    
-    2024-Present : AI-Powered Leader
-                 : Claude Code & Copilot
-                 : Tech Leadership
-                 : Enterprise Architecture
-```
-
-### **🎯 Career Growth Matrix**
-
-| **Year** | **Phase** | **Focus** | **Achievements** |
-|:---:|:---|:---|:---|
-| **2018** | 📚 Foundation | Flutter & Dart | First apps, API integration |
-| **2019** | 📱 First Apps | Production | Published apps, State management |
-| **2020** | 🏗️ Architecture | Clean Arch | Design patterns, Testing |
-| **2021** | 🔥 State Mgmt | BLoC Expert | Firebase mastery, Performance |
-| **2022** | 👨‍💼 Senior Dev | Enterprise | Payments, Maps, GPS tracking |
-| **2023** | 🏥 Domain Expert | Healthcare | Multi-app ecosystems |
-| **2024** | 🚀 Lead + AI | AI-Powered | Claude, Copilot, Tech leadership |
-
----
-
-## 📊 **GitHub Analytics**
-
-[![GitHub Analytics](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2000&pause=500&color=9400D3&center=true&vCenter=true&width=600&lines=GitHub+Performance+Analytics;Consistent+Code+Contributions;Enterprise+Development+Portfolio)](https://git.io/typing-svg)
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=HeshamMoYoussef&show_icons=true&theme=default&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HeshamMoYoussef&layout=compact&langs_count=8&theme=default&hide_border=true" alt="Top Languages"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=HeshamMoYoussef&theme=default&hide_border=true" alt="GitHub Streak"/>
-
-</div>
-
-### **🏆 GitHub Achievements**
-
-<div align="center">
-
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=HeshamMoYoussef&theme=flat&no-frame=true&no-bg=true&row=1&column=6)
-
-</div>
-
----
-
-## 🤝 **Let's Connect & Collaborate**
-
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=02569B&center=true&vCenter=true&width=600&lines=Ready+to+Build+Something+Amazing%3F;Let's+Create+Outstanding+Flutter+Apps!;Available+for+Enterprise+Projects)](https://git.io/typing-svg)
-
-### **📞 Get in Touch**
-
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat_Now-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201020082047)
-[![Phone](https://img.shields.io/badge/📞_+20_102_008_2047-Call_Me-02569B?style=for-the-badge)](tel:+201020082047)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hesham@dev-factsoftware.com)
-
-### **🌐 Find Me Online**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/devheshamaladss)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HeshamMoYoussef)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://dev-factsoftware.com)
-
-### **💼 Open for Opportunities**
-
-![Freelance](https://img.shields.io/badge/🚀_Freelance-Flutter_Development-02569B?style=for-the-badge)
-![Full Time](https://img.shields.io/badge/👥_Full_Time-Senior_Roles-54C5F8?style=for-the-badge)
+![Freelance](https://img.shields.io/badge/🚀_Freelance-Available-02569B?style=for-the-badge)
+![Full Time](https://img.shields.io/badge/👥_Full_Time-Open_to_Offers-54C5F8?style=for-the-badge)
 ![Consulting](https://img.shields.io/badge/💡_Consulting-Architecture_Review-FFC108?style=for-the-badge)
 ![Mentoring](https://img.shields.io/badge/🎓_Mentoring-Flutter_Training-00C853?style=for-the-badge)
 
-</div>
-
----
-
-<div align="center">
-
-### ⭐ **Star my repos and let's build something amazing together!**
-
-![Flutter](https://img.shields.io/badge/Flutter-6%2B_Years-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Apps](https://img.shields.io/badge/Apps-25%2B_Delivered-FFC108?style=for-the-badge)
-![Architecture](https://img.shields.io/badge/Architecture-Expert-54C5F8?style=for-the-badge)
-![AI Powered](https://img.shields.io/badge/AI_Powered-Development-9C27B0?style=for-the-badge)
-![Available](https://img.shields.io/badge/Status-Available_for_Hire-00C853?style=for-the-badge)
-
----
-
-[![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quote=Clean%20code%20always%20looks%20like%20it%20was%20written%20by%20someone%20who%20cares.&author=Robert%20C.%20Martin)](https://github.com/HeshamMoYoussef)
-
-</div>
-
-[![](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,2,2,2,2&height=120&section=footer)](https://github.com/HeshamMoYoussef)
-
-<div align="center">
-<b>Made with 💙 by Hesham Mohamed Youssef</b>
 <br/>
-<sub>🤖 AI-Powered Flutter Developer | 🏗️ Clean Architecture Expert | 🚀 Building the Future</sub>
+
+[![WhatsApp](https://img.shields.io/badge/Chat_on_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201020082047)
+[![Send Email](https://img.shields.io/badge/Send_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hesham@dev-factsoftware.com)
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/devheshamaladss)
+
+---
+
+<sub>Made with 💙 by Hesham Mohamed Youssef</sub>
+
 </div>
