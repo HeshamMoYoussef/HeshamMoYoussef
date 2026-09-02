@@ -2,14 +2,14 @@
 
 # Hesham Mohamed Youssef
 
-### Senior Software Developer & Mobile Architect
+### Chief Technology Officer · Team Lead · DevOps Architect (DevObs)
 
-`5+ Years Experience` · `9+ Production Apps` · `Enterprise Solutions`
+`5+ Years Experience` · `9+ Production Apps` · `5+ Multi-App Ecosystems` · `Enterprise-Grade Infrastructure`
 
 <br/>
 
 ![Status](https://img.shields.io/badge/🟢_Status-Available_for_Hire-00C853?style=for-the-badge)
-![Currently](https://img.shields.io/badge/🔨_Currently-Building_Enterprise_Apps-02569B?style=for-the-badge)
+![Currently](https://img.shields.io/badge/🔨_Currently-Architecting_Enterprise_Ecosystems-02569B?style=for-the-badge)
 ![Learning](https://img.shields.io/badge/📚_Learning-KMP_&_Compose_Multiplatform-7F52FF?style=for-the-badge)
 
 <br/>
@@ -28,23 +28,26 @@
 
 ---
 
-### 🧑‍💻 About Me
+### 🧑‍💼 Executive Summary
 
-Senior developer with 5+ years of hands-on experience designing and delivering production-grade applications across Android and iOS platforms. I've shipped 9+ apps to both the App Store and Google Play, spanning healthcare, food tech, e-commerce, and education.
+I'm a technology leader with 5+ years of experience taking products from architecture whiteboard to production scale — as a **CTO**, **Team Lead**, and **DevOps Architect**. I've led the design and delivery of **5+ multi-app ecosystems** and 9+ production applications across healthcare, food tech, e-commerce, and education, all built for high availability, real-time performance, and long-term maintainability.
 
-My core focus is clean architecture, scalable systems, and integrating AI-powered workflows to maximize development velocity. I currently work at **Dev Fact Software**, where I architect enterprise solutions, mentor junior developers, and drive best practices across teams.
+My core mastery is **Mobile Architecture** — Flutter & Dart as my primary craft — extended into full-stack and platform-level system design: cloud infrastructure, CI/CD automation, service architecture, and cross-functional team leadership. I own the full lifecycle: architecture decisions, infrastructure design, delivery pipelines, and mentoring the engineers who build alongside me.
+
+At **Dev Fact Software**, I set technical direction, architect enterprise-grade multi-service systems, build and own CI/CD pipelines, and grow engineering teams through mentorship and code-quality culture.
 
 ---
 
-### ⚡ Current Activity
+### ⚡ Current Focus
 
 ```
-🟢  Available for new projects & collaborations
-🔨  Building multi-app enterprise systems
-🤖  Integrating AI tools (Claude Code, Copilot, MCP) into daily workflows
+🟢  Available for CTO / Team Lead / Architecture engagements
+🏗️  Architecting multi-app, multi-service ecosystems for scale
+🔁  Designing CI/CD pipelines & release automation across platforms
+📡  Scaling WebSocket & real-time infrastructure for high-availability systems
+🤖  Embedding AI tooling (Claude Code, Copilot, MCP) into team workflows
+👥  Leading & mentoring cross-functional engineering teams
 📱  Exploring Kotlin Multiplatform & Compose Multiplatform
-👥  Mentoring junior Flutter developers
-📖  Contributing to open-source Flutter architecture samples
 ```
 
 ---
@@ -53,75 +56,92 @@ My core focus is clean architecture, scalable systems, and integrating AI-powere
 
 <table>
 <tr>
-<td><b>Mobile & Frontend</b></td>
+<td><b>Mobile Architecture (Primary Mastery)</b></td>
 <td>
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![iOS](https://img.shields.io/badge/iOS-000000?style=flat-square&logo=ios&logoColor=white)
-![Web](https://img.shields.io/badge/Web_(PWA)-02569B?style=flat-square&logo=flutter&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Android](https://img.shields.io/badge/Android_Native-3DDC84?style=flat-square&logo=android&logoColor=white)
+![iOS](https://img.shields.io/badge/iOS_Native-000000?style=flat-square&logo=ios&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![KMP](https://img.shields.io/badge/Kotlin_Multiplatform-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 
 </td>
 </tr>
 <tr>
-<td><b>Architecture</b></td>
+<td><b>Full-Stack & System Design</b></td>
+<td>
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td><b>Architecture & Patterns</b></td>
 <td>
 
 ![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-6C757D?style=flat-square)
+![Microservices](https://img.shields.io/badge/Microservices-FF6F00?style=flat-square)
 ![BLoC](https://img.shields.io/badge/BLoC-02569B?style=flat-square)
-![GetX](https://img.shields.io/badge/GetX-8B5CF6?style=flat-square)
-![Provider](https://img.shields.io/badge/Provider-00C853?style=flat-square)
 ![Riverpod](https://img.shields.io/badge/Riverpod-1565C0?style=flat-square)
-![MVI](https://img.shields.io/badge/MVI-FF5722?style=flat-square)
 ![MVVM](https://img.shields.io/badge/MVVM-795548?style=flat-square)
+![Domain-Driven Design](https://img.shields.io/badge/DDD-3E4C59?style=flat-square)
 ![SOLID](https://img.shields.io/badge/SOLID-FF6F00?style=flat-square)
 ![TDD](https://img.shields.io/badge/TDD-4CAF50?style=flat-square)
 
 </td>
 </tr>
 <tr>
-<td><b>Backend & Data</b></td>
+<td><b>DevOps & Infrastructure</b></td>
+<td>
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+![Fastlane](https://img.shields.io/badge/Fastlane-00F200?style=flat-square&logo=fastlane&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td><b>Data & Real-Time Systems</b></td>
 <td>
 
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![REST API](https://img.shields.io/badge/REST_API-009688?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
-![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=flat-square)
+![REST API](https://img.shields.io/badge/REST_API-009688?style=flat-square)
+![WebSocket](https://img.shields.io/badge/WebSocket_at_Scale-010101?style=flat-square)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Hive](https://img.shields.io/badge/Hive-FFC107?style=flat-square)
-![Drift](https://img.shields.io/badge/Drift_DB-02569B?style=flat-square)
 
 </td>
 </tr>
 <tr>
-<td><b>DevOps & CI/CD</b></td>
-<td>
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-![Fastlane](https://img.shields.io/badge/Fastlane-00F200?style=flat-square&logo=fastlane&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-</td>
-</tr>
-<tr>
-<td><b>Integrations</b></td>
+<td><b>Integrations & Platforms</b></td>
 <td>
 
 ![Google Maps](https://img.shields.io/badge/Google_Maps-4285F4?style=flat-square&logo=google-maps&logoColor=white)
-![GPS Tracking](https://img.shields.io/badge/GPS_Tracking-FF5722?style=flat-square)
 ![Stripe](https://img.shields.io/badge/Stripe-008CDD?style=flat-square&logo=stripe&logoColor=white)
 ![PayPal](https://img.shields.io/badge/PayPal-00457C?style=flat-square&logo=paypal&logoColor=white)
 ![FCM](https://img.shields.io/badge/Push_Notifications-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![IAP](https://img.shields.io/badge/In--App_Purchase-34A853?style=flat-square)
+![Play Store](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=google-play&logoColor=white)
+![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=app-store&logoColor=white)
 
 </td>
 </tr>
 <tr>
-<td><b>AI-Powered Dev</b></td>
+<td><b>AI-Augmented Engineering</b></td>
 <td>
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
@@ -132,77 +152,85 @@ My core focus is clean architecture, scalable systems, and integrating AI-powere
 
 </td>
 </tr>
-<tr>
-<td><b>Publishing</b></td>
-<td>
-
-![Play Store](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=google-play&logoColor=white)
-![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=app-store&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-
-</td>
-</tr>
 </table>
 
 ---
 
-### 🚀 Featured Projects
+### 🚀 Flagship Systems — Architected & Led
 
 <table>
 <tr>
 <td width="50%">
 
-#### 🏥 Emdad Homecare
+#### 🍽 Foodein — 5-App Restaurant Ecosystem
 
-Healthcare platform connecting patients with doctors & drivers for home medical visits. Serving thousands of patients across multiple cities.
+Architected a **5-application distributed system** (Customer, Kitchen, Delivery, Table, Waiter) sharing a single real-time backbone.
+
+**Architecture highlights:**
+- Designed **WebSocket infrastructure scaled** for concurrent order sync across all 5 apps with zero desync
+- Owned **CI/CD pipeline design** for coordinated multi-app releases
+- Led the engineering team through modular, service-oriented architecture
+- Built for **high availability** during peak restaurant traffic
+
+| App | Role in the Ecosystem |
+|:---|:---|
+| 📱 Customer App | Menu, cart, payments, live order tracking |
+| 🧑‍🍳 Kitchen App | Real-time order queue & fulfillment status |
+| 🚗 Delivery App | GPS routing & live driver tracking |
+| 🍽 Table App | QR-based ordering & split billing |
+| 👨‍🍳 Waiter App | Floor order-taking & payment processing |
+
+**Stack:** Flutter · WebSocket at Scale · Google Maps · CI/CD Automation
+
+</td>
+<td width="50%">
+
+#### 🏥 Emdad Homecare — Healthcare Platform
+
+Led architecture and infrastructure for a healthcare platform connecting patients, doctors, and drivers for home medical visits at multi-city scale.
+
+**Architecture highlights:**
+- Designed system for **high availability** across thousands of concurrent patients
+- Built **real-time GPS & dispatch infrastructure** for medical visit logistics
+- Established secure handling of medical history & multi-language delivery
+- Mentored the team on payment gateway integration & compliance-aware design
 
 `Real-time GPS` `Payment Gateways` `Multi-language` `Push Notifications` `Medical History`
 
-**Stack:** Flutter · BLoC · Firebase · Google Maps
-
-</td>
-<td width="50%">
-
-#### 👑 MedKing
-
-Medical education platform with premium video courses, assessments & certifications for medical students.
-
-`Video Streaming` `Subscriptions` `Offline Downloads` `Progress Tracking` `Certificates`
-
-**Stack:** Flutter · BLoC · Firebase
+**Stack:** Flutter · Firebase · Google Maps · Scalable Backend Services
 
 </td>
 </tr>
 <tr>
 <td width="50%">
 
-#### 🍽 Foodein — 5 App Ecosystem
+#### 👑 MedKing — EdTech Platform
 
-Complete restaurant management system with real-time synchronization across all modules.
+Architected a medical education platform delivering premium video courses, assessments, and certifications at scale.
 
-| App | Purpose |
-|:---|:---|
-| 📱 Customer App | Menu, cart, payments, order tracking |
-| 🧑‍🍳 Kitchen App | Real-time order management & status |
-| 🚗 Delivery App | GPS routing & live driver tracking |
-| 🍽 Table App | QR code scanning & split billing |
-| 👨‍🍳 Waiter App | Order taking & payment processing |
+**Architecture highlights:**
+- Infrastructure for **video streaming & offline delivery** under variable network conditions
+- Subscription & entitlement architecture with progress tracking at scale
 
-**Stack:** Flutter · Provider · WebSocket · Google Maps
+`Video Streaming` `Subscriptions` `Offline Downloads` `Progress Tracking` `Certificates`
+
+**Stack:** Flutter · Firebase · CI/CD Release Automation
 
 </td>
 <td width="50%">
 
-#### 💊 MEDICARE — 2 App Platform
+#### 💊 MEDICARE — 2-App Marketplace Platform
 
-Multi-vendor marketplace supporting multiple delivery categories with real-time tracking.
+Led the architecture for a multi-vendor delivery marketplace spanning pharmacy, grocery, food, and parcel delivery categories.
 
-`Pharmacy` `Grocery` `Food` `Parcel Delivery`
+**Architecture highlights:**
+- Multi-tenant, multi-vendor system design with **live tracking infrastructure**
+- Unified payments architecture across multiple vendor types
+- Social-login & identity architecture for rapid onboarding at scale
 
 `Multi-vendor` `Live Tracking` `Social Login` `Video Content` `Multiple Payments`
 
-**Stack:** Flutter · GetX · Firebase · Google Maps
+**Stack:** Flutter · Firebase · Google Maps
 
 </td>
 </tr>
@@ -210,30 +238,47 @@ Multi-vendor marketplace supporting multiple delivery categories with real-time 
 
 ---
 
-### 🎯 What I Bring to the Table
+### 🎯 Leadership & Architectural Impact
 
 <table>
 <tr>
 <td width="50%">
 
-#### 👥 Leadership & Process
-- Clean Architecture design for scalable apps
-- Team mentorship & code review culture
-- Agile methodology & sprint planning
-- Cross-functional collaboration with designers & backend teams
+#### 👥 Executive Leadership & Team Building
+- Set technical vision and architecture strategy as a CTO-level contributor
+- Team mentorship, code review culture, and engineering standards
+- CI/CD automation & release governance across multi-app portfolios
+- Cross-functional leadership across product, design, and backend teams
+- Agile delivery, sprint planning, and stakeholder communication
 
 </td>
 <td width="50%">
 
-#### 🔧 Technical Depth
-- Cross-platform apps from a single codebase (iOS, Android, Web)
-- AI-assisted development for faster delivery
-- Complex payment & real-time tracking integrations
-- Performance optimization & native-level UX
+#### 🔧 Deep Technical & Infrastructure Mastery
+- High-availability system design for real-time, multi-service platforms
+- WebSocket infrastructure scaled to synchronize 5-app ecosystems live
+- Cross-platform delivery from a single codebase (iOS, Android, Web)
+- Full-stack system design spanning mobile, backend, and DevOps
+- AI-augmented engineering workflows for faster, safer delivery
 
 </td>
 </tr>
 </table>
+
+---
+
+### 📊 GitHub Analytics
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=HeshamMoYoussef&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HeshamMoYoussef&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=HeshamMoYoussef&theme=tokyonight&hide_border=true)
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=HeshamMoYoussef&theme=tokyo-night&hide_border=true)
+
+</div>
 
 ---
 
@@ -284,11 +329,12 @@ Multi-vendor marketplace supporting multiple delivery categories with real-time 
 |:---:|:---|:---|
 | **2018** | Junior Developer | Flutter & Dart fundamentals, first production apps |
 | **2019** | Mid Developer | Published apps, REST API mastery, state management |
-| **2020** | Mid-Senior | Clean Architecture adoption, design patterns, testing |
-| **2021** | Senior Developer | BLoC expertise, Firebase advanced, performance tuning |
-| **2022** | Senior Developer | Enterprise projects, payment systems, GPS tracking |
-| **2023** | Senior Developer | Healthcare & restaurant multi-app ecosystems |
-| **2024+** | Senior + AI Pioneer | AI-powered dev, Claude Code, team mentorship |
+| **2020** | Mid-Senior Developer | Clean Architecture adoption, design patterns, testing |
+| **2021** | Senior Developer | BLoC expertise, Firebase at scale, performance tuning |
+| **2022** | Senior Developer | Enterprise projects, payment systems, GPS tracking infrastructure |
+| **2023** | Lead Developer | Healthcare & restaurant multi-app ecosystem architecture |
+| **2024** | Team Lead / DevOps Architect | CI/CD ownership, infrastructure scaling, team mentorship |
+| **2025+** | CTO / Executive Tech Leader | Technical vision, full-stack system design, AI-driven engineering |
 
 ---
 
@@ -296,14 +342,14 @@ Multi-vendor marketplace supporting multiple delivery categories with real-time 
 
 ### 🤝 Let's Work Together
 
-I'm available for **freelance projects**, **full-time senior roles**, **architecture consulting**, and **mentoring**.
+Available for **CTO / Technical Leadership roles**, **architecture consulting**, **DevOps engagements**, **full-time positions**, and **team mentoring**.
 
 <br/>
 
-![Freelance](https://img.shields.io/badge/🚀_Freelance-Available-02569B?style=for-the-badge)
-![Full Time](https://img.shields.io/badge/👥_Full_Time-Open_to_Offers-54C5F8?style=for-the-badge)
-![Consulting](https://img.shields.io/badge/💡_Consulting-Architecture_Review-FFC108?style=for-the-badge)
-![Mentoring](https://img.shields.io/badge/🎓_Mentoring-Flutter_Training-00C853?style=for-the-badge)
+![Full Time](https://img.shields.io/badge/👔_Full_Time-CTO_/_Tech_Lead_Roles-02569B?style=for-the-badge)
+![Consulting](https://img.shields.io/badge/💡_Consulting-Architecture_&_DevOps-FFC108?style=for-the-badge)
+![Freelance](https://img.shields.io/badge/🚀_Freelance-Available-00C853?style=for-the-badge)
+![Mentoring](https://img.shields.io/badge/🎓_Mentoring-Team_&_Flutter_Training-54C5F8?style=for-the-badge)
 
 <br/>
 
@@ -313,6 +359,6 @@ I'm available for **freelance projects**, **full-time senior roles**, **architec
 
 ---
 
-<sub>Made with 💙 by Hesham Mohamed Youssef</sub>
+<sub>Made with 💙 by Hesham Mohamed Youssef — CTO · Team Lead · DevOps Architect</sub>
 
 </div>
